@@ -1,0 +1,19 @@
+[project]
+name = "nekomcp_timer"
+version = "0.1.0"
+description = "Timer MCP"
+readme = "README.md"
+authors = [
+    { name = "neko64", email = "neko64@outlook.jp" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=3.1.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.9,<0.11.0"]
+build-backend = "uv_build"
+
+[project.scripts]
+nekomcp_timer = "nekomcp_timer.timer:main"
